@@ -35,7 +35,3 @@ See the [docs/](docs/) folder for detailed guides.
 - Always match your framework version to your game branch/version.
 
 Contributions and corrections welcome.
-
-## Provenance
-
-Imported from [squirelworks/sn1modding](https://github.com/squirelworks/sn1modding) at bd63d5b6b258ea7de0b4ae1e3c05eb3c1ef5b0de on 2026-12-05. Earlier history lives in the original repository.
